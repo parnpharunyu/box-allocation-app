@@ -1,0 +1,5 @@
+.layout-main { min-height: 100vh; }
+.layout-main-header { height: auto; padding: 18px 32px; border-bottom: 1px solid #eeeeee; }
+.layout-main-title { font-size: 22px; font-weight: 700; line-height: 28px; }
+.layout-main-subtitle { color: #777777; line-height: 22px; }
+.layout-main-content { padding: 24px 32px; }
